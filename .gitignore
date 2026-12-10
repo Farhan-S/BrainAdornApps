@@ -14,4 +14,6 @@
 .cxx
 local.properties
 node_modules
-config.bat
+
+# env files (secrets - never commit)
+.env*
